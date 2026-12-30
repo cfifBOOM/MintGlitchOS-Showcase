@@ -15,7 +15,7 @@
 | **Android 15 / LineageOS 22.2** | **Native Windows / WPF** |
 | OnePlus 6T и 6T McLaren (fajita) | ThinkPad L15 — экспериментальная площадка |
 | **2.0.0 — опубликовано** | **0.2.0 — проверенный прототип, публичной сборки пока нет** |
-| <img src="assets/mobile-showcase.png" alt="MintGlitchOS Mobile — интерфейс OnePlus 6T" width="100%"> | <img src="assets/desktop-preview.png" alt="MintGlitchOS Desktop — визуальный предварительный просмотр оболочки" width="100%"> |
+| <img src="assets/mobile-showcase.png" alt="MintGlitchOS Mobile — визуальный стиль Мяты" width="100%"> | <img src="assets/desktop-preview.png" alt="MintGlitchOS Desktop — визуальный предварительный просмотр оболочки" width="100%"> |
 
 ### Мята / Myata
 
